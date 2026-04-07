@@ -1,0 +1,18 @@
+/* Animasi Fade In */
+.fade-in {
+  @apply opacity-0 transition-opacity duration-700;
+}
+.fade-in.visible {
+  @apply opacity-100;
+}
+
+/* Floating buttons */
+.floating-btn {
+  @apply fixed bottom-5 right-5 w-14 h-14 rounded-full flex items-center justify-center shadow-lg text-white text-2xl cursor-pointer;
+}
+.floating-btn-instagram {
+  @apply bg-pink-500 hover:bg-pink-600;
+}
+.floating-btn-wa {
+  @apply bg-green-500 hover:bg-green-600;
+}

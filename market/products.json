@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Kaos Polos",
+    "price": 120000,
+    "youtubeId": "eZWv_Dvyz38",
+    "desc": "Kaos polos nyaman untuk sehari-hari."
+  },
+  {
+    "id": 2,
+    "name": "Celana Jeans",
+    "price": 250000,
+    "youtubeId": "G7vjEalrUaI",
+    "desc": "Celana jeans stylish dan awet."
+  },
+  {
+    "id": 3,
+    "name": "Topi Snapback",
+    "price": 85000,
+    "youtubeId": "7nXFLAQIRAk",
+    "desc": "Topi snapback keren untuk segala usia."
+  },
+  {
+    "id": 4,
+    "name": "Kembang Api",
+    "price": 350000,
+    "youtubeId": "G7vjEalrUaI",
+    "desc": "Sepatu sneakers nyaman dan stylish."
+  }
+]
